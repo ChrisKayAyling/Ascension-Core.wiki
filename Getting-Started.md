@@ -1,4 +1,4 @@
-<?php
+`<?php
 require_once('../vendor/autoload.php');
 
 \Ascension\Core::__loadSettings();
@@ -12,4 +12,4 @@ require_once('../vendor/autoload.php');
     )
 );
 
-\Ascension\Core::ascend();
+\Ascension\Core::ascend();`
