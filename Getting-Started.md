@@ -4,7 +4,7 @@ require_once('../vendor/autoload.php');
 \Ascension\Core::__loadSettings();
 
 \Ascension\Core::addDataStorageObject("8x8",
-    new \CMA\DatabaseConnector\MSSQLConnector(
+    new \DBExample\DatabaseConnector\MSSQLConnector(
         \Ascension\Core::$Resources['Settings']->Database->Hostname,
         \Ascension\Core::$Resources['Settings']->Database->Database,
         \Ascension\Core::$Resources['Settings']->Database->UID,
