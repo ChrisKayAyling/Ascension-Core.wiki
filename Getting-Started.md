@@ -1,9 +1,12 @@
-```<?php
+```
+<?php
 
 use Ascension\Core;
-use Default\DatabaseConnector\MSSQLConnector;
+use CMA\DatabaseConnector\MSSQLConnector;
 
 require_once('../vendor/autoload.php');
+
+Core::$Debug = false;
 
 try {
     Core::__loadSettings();
