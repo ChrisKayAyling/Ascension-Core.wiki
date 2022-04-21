@@ -1,7 +1,7 @@
 ```<?php
 
 use Ascension\Core;
-use CMA\DatabaseConnector\MSSQLConnector;
+use Default\DatabaseConnector\MSSQLConnector;
 
 require_once('../vendor/autoload.php');
 
