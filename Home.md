@@ -31,7 +31,8 @@ To bring in Ascension Core into your project the following code can be added to 
 
 ### Bootstrapping the core
 
-`<?php
+`
+<?php
 
 use Ascension\Core;
 
