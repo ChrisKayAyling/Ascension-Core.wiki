@@ -80,8 +80,11 @@ try {
 ### Core Properties
 
 ```Core::$Debug = false;``` - Shows the Kint PHP debugger for Core routing and functionality - NB: Must be disabled for XHR related calls to take place.
+
 ```Core::$TemplateDevelopmentMode = true;``` - Enables the rapid re-caching of Twig templates, especially useful in a development environment, for production this can be turned off for faster Twig rendering.
+
 ```Core::$EnableCommonHelpers = true;``` - Enables or disables the Common property set within the XHR calls made to the system. This property contains helper data such as time and date as well as well as the contents of _SESSION.
+
 ```Core::addCustomTemplate('Header', 'components/header.twig');``` - addCustomTemplate specifies a custom template that will used to override the pre packaged templates contained within the core directory.
 
 
