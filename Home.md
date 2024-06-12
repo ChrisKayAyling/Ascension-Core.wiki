@@ -4,7 +4,7 @@
 
 To bring in Ascension Core into your project the following code can be added to your composer.json. 
 
-`
+```
 {
     "name": "yourexample/project",
     "description": "An Example applicaiton",
@@ -27,7 +27,7 @@ To bring in Ascension Core into your project the following code can be added to 
         "psr-0" : {"": "lib"}
     }
 }
-`
+```
 
 ### Bootstrapping the core
 
